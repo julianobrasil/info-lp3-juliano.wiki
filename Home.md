@@ -1,1 +1,1 @@
-Welcome to the info-lp3-juliano wiki!
+Bem vindo ao wiki de ajuda da disciplina LP3
