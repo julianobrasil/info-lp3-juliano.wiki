@@ -4,4 +4,4 @@ Instruções Gerais do Git
 
 - [Vídeo sobre como fazer um squash](https://youtu.be/CatULOS0i5g)
 
-- [Quando fizer besteira...](https://github.com/julianobrasil/sar-frontend/wiki/Quando-fizer-besteira...)
+- [Quando fizer besteira...](https://github.com/julianobrasil/info-lp3-juliano/wiki/Quando-fizer-besteira...)
